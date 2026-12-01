@@ -1,0 +1,1120 @@
+{
+  "best_flights": [
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T22:15",
+          "arrival_airport": "ATH",
+          "arrival_airport_name": "Athens International Airport \"Eleftherios Venizelos\"",
+          "arrival_time": "2027-01-31T03:50",
+          "duration_minutes": 215,
+          "airline": "Aegean",
+          "airline_logo": null,
+          "flight_number": "A3 609",
+          "aircraft": "Airbus A321neo",
+          "travel_class": "business",
+          "legroom": "30 in",
+          "extensions": [
+            "Average legroom (30 in)",
+            "Free Wi-Fi",
+            "In-seat USB outlet",
+            "Stream media to your device"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        },
+        {
+          "departure_airport": "ATH",
+          "departure_airport_name": "Athens International Airport \"Eleftherios Venizelos\"",
+          "departure_time": "2027-01-31T08:45",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-31T16:10",
+          "duration_minutes": 325,
+          "airline": "Aegean",
+          "airline_logo": null,
+          "flight_number": "A3 958",
+          "aircraft": "Airbus A320neo",
+          "travel_class": "business",
+          "legroom": "30 in",
+          "extensions": [
+            "Average legroom (30 in)",
+            "Free Wi-Fi",
+            "In-seat USB outlet",
+            "Stream media to your device"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [
+        {
+          "duration_minutes": 295,
+          "airport": "ATH",
+          "airport_name": "Athens International Airport \"Eleftherios Venizelos\"",
+          "overnight": false
+        }
+      ],
+      "total_duration_minutes": 835,
+      "price": 1733.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgtBMzYwOXxBMzk1OBoLCMXJChACGgNHQlA4HXDx4Q0=",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTAxLTMwIh8KA0xIUhIKMjAyNy0wMS0zMBoDQVRIKgJBMzIDNjA5Ih8KA0FUSBIKMjAyNy0wMS0zMRoDRFhCKgJBMzIDOTU4agcIARIDTEhScgcIARIDRFhCQAFIA3ABggELCP___________wGYAQI&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAhpgEgoyMDI3LTAxLTMwIh8KA0xIUhIKMjAyNy0wMS0zMBoDQVRIKgJBMzIDNjA5Ih8KA0FUSBIKMjAyNy0wMS0zMRoDRFhCKgJBMzIDOTU4agcIARIDTEhScgcIARIDRFhCQAFIA3ABggELCP___________wGYAQI",
+      "departure_token": null,
+      "carbon_emissions_grams": 626000,
+      "carbon_emissions_diff_typical": -970000,
+      "airline_logo": null,
+      "extensions": []
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T14:00",
+          "arrival_airport": "CAI",
+          "arrival_airport_name": "Cairo International Airport",
+          "arrival_time": "2027-01-30T20:50",
+          "duration_minutes": 290,
+          "airline": "EgyptAir",
+          "airline_logo": null,
+          "flight_number": "MS 778",
+          "aircraft": "Airbus A350",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": true,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        },
+        {
+          "departure_airport": "CAI",
+          "departure_airport_name": "Cairo International Airport",
+          "departure_time": "2027-01-30T22:25",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-31T03:45",
+          "duration_minutes": 200,
+          "airline": "EgyptAir",
+          "airline_logo": null,
+          "flight_number": "MS 910",
+          "aircraft": "Boeing 737MAX 8 Passenger",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Extra reclining seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [
+        {
+          "duration_minutes": 95,
+          "airport": "CAI",
+          "airport_name": "Cairo International Airport",
+          "overnight": false
+        }
+      ],
+      "total_duration_minutes": 585,
+      "price": 1952.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgtNUzc3OHxNUzkxMBoLCKT0CxACGgNHQlA4HXCRwA8=",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTAxLTMwIh8KA0xIUhIKMjAyNy0wMS0zMBoDQ0FJKgJNUzIDNzc4Ih8KA0NBSRIKMjAyNy0wMS0zMBoDRFhCKgJNUzIDOTEwagcIARIDTEhScgcIARIDRFhCQAFIA3ABggELCP___________wGYAQI&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAhpgEgoyMDI3LTAxLTMwIh8KA0xIUhIKMjAyNy0wMS0zMBoDQ0FJKgJNUzIDNzc4Ih8KA0NBSRIKMjAyNy0wMS0zMBoDRFhCKgJNUzIDOTEwagcIARIDTEhScgcIARIDRFhCQAFIA3ABggELCP___________wGYAQI",
+      "departure_token": null,
+      "carbon_emissions_grams": 1192000,
+      "carbon_emissions_diff_typical": -404000,
+      "airline_logo": null,
+      "extensions": []
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T19:20",
+          "arrival_airport": "CDG",
+          "arrival_airport_name": "Aéroport de Paris-Charles de Gaulle",
+          "arrival_time": "2027-01-30T21:40",
+          "duration_minutes": 80,
+          "airline": "Air France",
+          "airline_logo": null,
+          "flight_number": "AF 1181",
+          "aircraft": "Airbus A220-300 Passenger",
+          "travel_class": "business",
+          "legroom": "30 in",
+          "extensions": [
+            "Average legroom (30 in)",
+            "In-seat USB outlet"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        },
+        {
+          "departure_airport": "CDG",
+          "departure_airport_name": "Aéroport de Paris-Charles de Gaulle",
+          "departure_time": "2027-01-30T23:05",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-31T09:00",
+          "duration_minutes": 415,
+          "airline": "Air France",
+          "airline_logo": null,
+          "flight_number": "AF 658",
+          "aircraft": "Boeing 777",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Individual suite",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [
+        {
+          "duration_minutes": 85,
+          "airport": "CDG",
+          "airport_name": "Aéroport de Paris-Charles de Gaulle",
+          "overnight": false
+        }
+      ],
+      "total_duration_minutes": 580,
+      "price": 2031.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgxBRjExODF8QUY2NTgaCwihsgwQAhoDR0JQOB1w55AQ",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTAxLTMwIiAKA0xIUhIKMjAyNy0wMS0zMBoDQ0RHKgJBRjIEMTE4MSIfCgNDREcSCjIwMjctMDEtMzAaA0RYQioCQUYyAzY1OGoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAhphEgoyMDI3LTAxLTMwIiAKA0xIUhIKMjAyNy0wMS0zMBoDQ0RHKgJBRjIEMTE4MSIfCgNDREcSCjIwMjctMDEtMzAaA0RYQioCQUYyAzY1OGoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC",
+      "departure_token": null,
+      "carbon_emissions_grams": 1512000,
+      "carbon_emissions_diff_typical": -84000,
+      "airline_logo": null,
+      "extensions": []
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T09:10",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-30T20:00",
+          "duration_minutes": 410,
+          "airline": "Emirates",
+          "airline_logo": null,
+          "flight_number": "EK 8",
+          "aircraft": "Airbus A380",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [],
+      "total_duration_minutes": 410,
+      "price": 3142.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgNFSzgaCwijlhMQAhoDR0JQOB1w2PoY",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho9EgoyMDI3LTAxLTMwIh0KA0xIUhIKMjAyNy0wMS0zMBoDRFhCKgJFSzIBOGoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAho9EgoyMDI3LTAxLTMwIh0KA0xIUhIKMjAyNy0wMS0zMBoDRFhCKgJFSzIBOGoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC",
+      "departure_token": null,
+      "carbon_emissions_grams": 1536000,
+      "carbon_emissions_diff_typical": -60000,
+      "airline_logo": null,
+      "extensions": []
+    }
+  ],
+  "other_flights": [
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T16:05",
+          "arrival_airport": "AMM",
+          "arrival_airport_name": "Queen Alia International Airport",
+          "arrival_time": "2027-01-31T00:05",
+          "duration_minutes": 300,
+          "airline": "Royal Jordanian",
+          "airline_logo": null,
+          "flight_number": "RJ 112",
+          "aircraft": "Boeing 787",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Individual suite",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        },
+        {
+          "departure_airport": "AMM",
+          "departure_airport_name": "Queen Alia International Airport",
+          "departure_time": "2027-01-31T08:40",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-31T12:45",
+          "duration_minutes": 185,
+          "airline": "Royal Jordanian",
+          "airline_logo": null,
+          "flight_number": "RJ 610",
+          "aircraft": "Airbus A321neo",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [
+        {
+          "duration_minutes": 515,
+          "airport": "AMM",
+          "airport_name": "Queen Alia International Airport",
+          "overnight": false
+        }
+      ],
+      "total_duration_minutes": 1000,
+      "price": 1552.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgtSSjExMnxSSjYxMBoLCKq8CRACGgNHQlA4HXCJqgw=",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTAxLTMwIh8KA0xIUhIKMjAyNy0wMS0zMBoDQU1NKgJSSjIDMTEyIh8KA0FNTRIKMjAyNy0wMS0zMRoDRFhCKgJSSjIDNjEwagcIARIDTEhScgcIARIDRFhCQAFIA3ABggELCP___________wGYAQI&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAhpgEgoyMDI3LTAxLTMwIh8KA0xIUhIKMjAyNy0wMS0zMBoDQU1NKgJSSjIDMTEyIh8KA0FNTRIKMjAyNy0wMS0zMRoDRFhCKgJSSjIDNjEwagcIARIDTEhScgcIARIDRFhCQAFIA3ABggELCP___________wGYAQI",
+      "departure_token": null,
+      "carbon_emissions_grams": 1088000,
+      "carbon_emissions_diff_typical": -508000,
+      "airline_logo": null,
+      "extensions": []
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T12:10",
+          "arrival_airport": "BEY",
+          "arrival_airport_name": "Beirut-Rafic Hariri International Airport",
+          "arrival_time": "2027-01-30T18:45",
+          "duration_minutes": 275,
+          "airline": "MEA",
+          "airline_logo": null,
+          "flight_number": "ME 202",
+          "aircraft": "Airbus A321neo",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Extra reclining seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        },
+        {
+          "departure_airport": "BEY",
+          "departure_airport_name": "Beirut-Rafic Hariri International Airport",
+          "departure_time": "2027-01-31T07:10",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-31T12:30",
+          "duration_minutes": 200,
+          "airline": "MEA",
+          "airline_logo": null,
+          "flight_number": "ME 426",
+          "aircraft": "Airbus A330",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [
+        {
+          "duration_minutes": 745,
+          "airport": "BEY",
+          "airport_name": "Beirut-Rafic Hariri International Airport",
+          "overnight": false
+        }
+      ],
+      "total_duration_minutes": 1220,
+      "price": 1704.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgtNRTIwMnxNRTQyNhoLCIqzChACGgNHQlA4HXDSxA0=",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTAxLTMwIh8KA0xIUhIKMjAyNy0wMS0zMBoDQkVZKgJNRTIDMjAyIh8KA0JFWRIKMjAyNy0wMS0zMRoDRFhCKgJNRTIDNDI2agcIARIDTEhScgcIARIDRFhCQAFIA3ABggELCP___________wGYAQI&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAhpgEgoyMDI3LTAxLTMwIh8KA0xIUhIKMjAyNy0wMS0zMBoDQkVZKgJNRTIDMjAyIh8KA0JFWRIKMjAyNy0wMS0zMRoDRFhCKgJNRTIDNDI2agcIARIDTEhScgcIARIDRFhCQAFIA3ABggELCP___________wGYAQI",
+      "departure_token": null,
+      "carbon_emissions_grams": 1162000,
+      "carbon_emissions_diff_typical": -434000,
+      "airline_logo": null,
+      "extensions": []
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T20:05",
+          "arrival_airport": "MCT",
+          "arrival_airport_name": "Muscat International Airport",
+          "arrival_time": "2027-01-31T07:15",
+          "duration_minutes": 430,
+          "airline": "Oman Air",
+          "airline_logo": null,
+          "flight_number": "WY 102",
+          "aircraft": "Boeing 787",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        },
+        {
+          "departure_airport": "MCT",
+          "departure_airport_name": "Muscat International Airport",
+          "departure_time": "2027-01-31T08:50",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-31T10:00",
+          "duration_minutes": 70,
+          "airline": "Oman Air",
+          "airline_logo": null,
+          "flight_number": "WY 603",
+          "aircraft": "Boeing 737MAX 8 Passenger",
+          "travel_class": "economy",
+          "legroom": "30 in",
+          "extensions": [
+            "Average legroom (30 in)",
+            "In-seat USB outlet"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [
+        {
+          "duration_minutes": 95,
+          "airport": "MCT",
+          "airport_name": "Muscat International Airport",
+          "overnight": false
+        }
+      ],
+      "total_duration_minutes": 595,
+      "price": 1965.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgtXWTEwMnxXWTYwMxoLCIj/CxACGgNHQlA4HXCVzg8=",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTAxLTMwIh8KA0xIUhIKMjAyNy0wMS0zMBoDTUNUKgJXWTIDMTAyIh8KA01DVBIKMjAyNy0wMS0zMRoDRFhCKgJXWTIDNjAzagcIARIDTEhScgcIARIDRFhCQAFIA3ABggELCP___________wGYAQI&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAhpgEgoyMDI3LTAxLTMwIh8KA0xIUhIKMjAyNy0wMS0zMBoDTUNUKgJXWTIDMTAyIh8KA01DVBIKMjAyNy0wMS0zMRoDRFhCKgJXWTIDNjAzagcIARIDTEhScgcIARIDRFhCQAFIA3ABggELCP___________wGYAQI",
+      "departure_token": null,
+      "carbon_emissions_grams": 1442000,
+      "carbon_emissions_diff_typical": -154000,
+      "airline_logo": null,
+      "extensions": []
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T08:55",
+          "arrival_airport": "CDG",
+          "arrival_airport_name": "Aéroport de Paris-Charles de Gaulle",
+          "arrival_time": "2027-01-30T11:20",
+          "duration_minutes": 85,
+          "airline": "Air France",
+          "airline_logo": null,
+          "flight_number": "AF 1681",
+          "aircraft": "Airbus A220-300 Passenger",
+          "travel_class": "business",
+          "legroom": "30 in",
+          "extensions": [
+            "Average legroom (30 in)",
+            "In-seat USB outlet"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        },
+        {
+          "departure_airport": "CDG",
+          "departure_airport_name": "Aéroport de Paris-Charles de Gaulle",
+          "departure_time": "2027-01-30T13:30",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-30T23:20",
+          "duration_minutes": 410,
+          "airline": "Air France",
+          "airline_logo": null,
+          "flight_number": "AF 662",
+          "aircraft": "Boeing 777",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Lie flat seat",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [
+        {
+          "duration_minutes": 130,
+          "airport": "CDG",
+          "airport_name": "Aéroport de Paris-Charles de Gaulle",
+          "overnight": false
+        }
+      ],
+      "total_duration_minutes": 625,
+      "price": 2031.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgxBRjE2ODF8QUY2NjIaCwihsgwQAhoDR0JQOB1w55AQ",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTAxLTMwIiAKA0xIUhIKMjAyNy0wMS0zMBoDQ0RHKgJBRjIEMTY4MSIfCgNDREcSCjIwMjctMDEtMzAaA0RYQioCQUYyAzY2MmoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAhphEgoyMDI3LTAxLTMwIiAKA0xIUhIKMjAyNy0wMS0zMBoDQ0RHKgJBRjIEMTY4MSIfCgNDREcSCjIwMjctMDEtMzAaA0RYQioCQUYyAzY2MmoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC",
+      "departure_token": null,
+      "carbon_emissions_grams": 1618000,
+      "carbon_emissions_diff_typical": 22000,
+      "airline_logo": null,
+      "extensions": []
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T16:30",
+          "arrival_airport": "IST",
+          "arrival_airport_name": "Istanbul Airport",
+          "arrival_time": "2027-01-30T23:20",
+          "duration_minutes": 230,
+          "airline": "Turkish Airlines",
+          "airline_logo": null,
+          "flight_number": "TK 1986",
+          "aircraft": "Airbus A330",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        },
+        {
+          "departure_airport": "IST",
+          "departure_airport_name": "Istanbul Airport",
+          "departure_time": "2027-01-31T01:20",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-31T06:55",
+          "duration_minutes": 275,
+          "airline": "Turkish Airlines",
+          "airline_logo": null,
+          "flight_number": "TK 762",
+          "aircraft": "Airbus A321neo",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [
+        {
+          "duration_minutes": 120,
+          "airport": "IST",
+          "airport_name": "Istanbul Airport",
+          "overnight": false
+        }
+      ],
+      "total_duration_minutes": 625,
+      "price": 2364.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgxUSzE5ODZ8VEs3NjIaCwiUtg4QAhoDR0JQOB1wj+MS",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTAxLTMwIiAKA0xIUhIKMjAyNy0wMS0zMBoDSVNUKgJUSzIEMTk4NiIfCgNJU1QSCjIwMjctMDEtMzEaA0RYQioCVEsyAzc2MmoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAhphEgoyMDI3LTAxLTMwIiAKA0xIUhIKMjAyNy0wMS0zMBoDSVNUKgJUSzIEMTk4NiIfCgNJU1QSCjIwMjctMDEtMzEaA0RYQioCVEsyAzc2MmoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC",
+      "departure_token": null,
+      "carbon_emissions_grams": 1097000,
+      "carbon_emissions_diff_typical": -499000,
+      "airline_logo": null,
+      "extensions": []
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T11:20",
+          "arrival_airport": "IST",
+          "arrival_airport_name": "Istanbul Airport",
+          "arrival_time": "2027-01-30T18:15",
+          "duration_minutes": 235,
+          "airline": "Turkish Airlines",
+          "airline_logo": null,
+          "flight_number": "TK 1980",
+          "aircraft": "Airbus A350",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        },
+        {
+          "departure_airport": "IST",
+          "departure_airport_name": "Istanbul Airport",
+          "departure_time": "2027-01-30T19:35",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-31T01:10",
+          "duration_minutes": 275,
+          "airline": "Turkish Airlines",
+          "airline_logo": null,
+          "flight_number": "TK 760",
+          "aircraft": "Airbus A330",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [
+        {
+          "duration_minutes": 80,
+          "airport": "IST",
+          "airport_name": "Istanbul Airport",
+          "overnight": false
+        }
+      ],
+      "total_duration_minutes": 590,
+      "price": 2374.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgxUSzE5ODB8VEs3NjAaCwj8vQ4QAhoDR0JQOB1wpO0S",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTAxLTMwIiAKA0xIUhIKMjAyNy0wMS0zMBoDSVNUKgJUSzIEMTk4MCIfCgNJU1QSCjIwMjctMDEtMzAaA0RYQioCVEsyAzc2MGoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAhphEgoyMDI3LTAxLTMwIiAKA0xIUhIKMjAyNy0wMS0zMBoDSVNUKgJUSzIEMTk4MCIfCgNJU1QSCjIwMjctMDEtMzAaA0RYQioCVEsyAzc2MGoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC",
+      "departure_token": null,
+      "carbon_emissions_grams": 1600000,
+      "carbon_emissions_diff_typical": 4000,
+      "airline_logo": null,
+      "extensions": []
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T08:05",
+          "arrival_airport": "DOH",
+          "arrival_airport_name": "Hamad International Airport",
+          "arrival_time": "2027-01-30T17:50",
+          "duration_minutes": 405,
+          "airline": "Qatar Airways",
+          "airline_logo": null,
+          "flight_number": "QR 6",
+          "aircraft": "Airbus A350",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Individual suite",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": [
+            "British Airways"
+          ]
+        },
+        {
+          "departure_airport": "DOH",
+          "departure_airport_name": "Hamad International Airport",
+          "departure_time": "2027-01-30T18:35",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-30T20:55",
+          "duration_minutes": 80,
+          "airline": "Qatar Airways",
+          "airline_logo": null,
+          "flight_number": "QR 1014",
+          "aircraft": "Airbus A350",
+          "travel_class": "first",
+          "legroom": null,
+          "extensions": [
+            "Individual suite",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [
+        {
+          "duration_minutes": 45,
+          "airport": "DOH",
+          "airport_name": "Hamad International Airport",
+          "overnight": false
+        }
+      ],
+      "total_duration_minutes": 530,
+      "price": 2664.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgpRUjZ8UVIxMDE0GgsIxKAQEAIaA0dCUDgdcJmUFQ==",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpfEgoyMDI3LTAxLTMwIh0KA0xIUhIKMjAyNy0wMS0zMBoDRE9IKgJRUjIBNiIgCgNET0gSCjIwMjctMDEtMzAaA0RYQioCUVIyBDEwMTRqBwgBEgNMSFJyBwgBEgNEWEJAAUgDcAGCAQsI____________AZgBAg&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAhpfEgoyMDI3LTAxLTMwIh0KA0xIUhIKMjAyNy0wMS0zMBoDRE9IKgJRUjIBNiIgCgNET0gSCjIwMjctMDEtMzAaA0RYQioCUVIyBDEwMTRqBwgBEgNMSFJyBwgBEgNEWEJAAUgDcAGCAQsI____________AZgBAg",
+      "departure_token": null,
+      "carbon_emissions_grams": 1572000,
+      "carbon_emissions_diff_typical": -24000,
+      "airline_logo": null,
+      "extensions": [
+        "British Airways"
+      ]
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T09:30",
+          "arrival_airport": "BAH",
+          "arrival_airport_name": "Bahrain International Airport",
+          "arrival_time": "2027-01-30T19:10",
+          "duration_minutes": 400,
+          "airline": "Gulf Air",
+          "airline_logo": null,
+          "flight_number": "GF 2",
+          "aircraft": "Boeing 787",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        },
+        {
+          "departure_airport": "BAH",
+          "departure_airport_name": "Bahrain International Airport",
+          "departure_time": "2027-01-30T20:20",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-30T22:45",
+          "duration_minutes": 85,
+          "airline": "Gulf Air",
+          "airline_logo": null,
+          "flight_number": "GF 512",
+          "aircraft": "Airbus A321neo",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [
+        {
+          "duration_minutes": 70,
+          "airport": "BAH",
+          "airport_name": "Bahrain International Airport",
+          "overnight": false
+        }
+      ],
+      "total_duration_minutes": 555,
+      "price": 2694.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEglHRjJ8R0Y1MTIaCwi4uBAQAhoDR0JQOB1wqLMV",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpeEgoyMDI3LTAxLTMwIh0KA0xIUhIKMjAyNy0wMS0zMBoDQkFIKgJHRjIBMiIfCgNCQUgSCjIwMjctMDEtMzAaA0RYQioCR0YyAzUxMmoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAhpeEgoyMDI3LTAxLTMwIh0KA0xIUhIKMjAyNy0wMS0zMBoDQkFIKgJHRjIBMiIfCgNCQUgSCjIwMjctMDEtMzAaA0RYQioCR0YyAzUxMmoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC",
+      "departure_token": null,
+      "carbon_emissions_grams": 1361000,
+      "carbon_emissions_diff_typical": -235000,
+      "airline_logo": null,
+      "extensions": []
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T20:00",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-31T07:45",
+          "duration_minutes": 465,
+          "airline": "British Airways",
+          "airline_logo": null,
+          "flight_number": "BA 105",
+          "aircraft": "Boeing 787-10",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Individual suite",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [],
+      "total_duration_minutes": 465,
+      "price": 3078.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgVCQTEwNRoLCKTkEhACGgNHQlA4HXDPuRg=",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTMwIh8KA0xIUhIKMjAyNy0wMS0zMBoDRFhCKgJCQTIDMTA1agcIARIDTEhScgcIARIDRFhCQAFIA3ABggELCP___________wGYAQI&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAho_EgoyMDI3LTAxLTMwIh8KA0xIUhIKMjAyNy0wMS0zMBoDRFhCKgJCQTIDMTA1agcIARIDTEhScgcIARIDRFhCQAFIA3ABggELCP___________wGYAQI",
+      "departure_token": null,
+      "carbon_emissions_grams": 1197000,
+      "carbon_emissions_diff_typical": -399000,
+      "airline_logo": null,
+      "extensions": []
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T13:40",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-31T00:45",
+          "duration_minutes": 425,
+          "airline": "Emirates",
+          "airline_logo": null,
+          "flight_number": "EK 2",
+          "aircraft": "Airbus A380",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": false,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [],
+      "total_duration_minutes": 425,
+      "price": 3142.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgNFSzIaCwijlhMQAhoDR0JQOB1w2PoY",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho9EgoyMDI3LTAxLTMwIh0KA0xIUhIKMjAyNy0wMS0zMBoDRFhCKgJFSzIBMmoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAho9EgoyMDI3LTAxLTMwIh0KA0xIUhIKMjAyNy0wMS0zMBoDRFhCKgJFSzIBMmoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC",
+      "departure_token": null,
+      "carbon_emissions_grams": 1542000,
+      "carbon_emissions_diff_typical": -54000,
+      "airline_logo": null,
+      "extensions": []
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T15:50",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-31T02:40",
+          "duration_minutes": 410,
+          "airline": "Emirates",
+          "airline_logo": null,
+          "flight_number": "EK 30",
+          "aircraft": "Airbus A380",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [],
+      "total_duration_minutes": 410,
+      "price": 3142.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgRFSzMwGgsIo5YTEAIaA0dCUDgdcNj6GA==",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTAxLTMwIh4KA0xIUhIKMjAyNy0wMS0zMBoDRFhCKgJFSzICMzBqBwgBEgNMSFJyBwgBEgNEWEJAAUgDcAGCAQsI____________AZgBAg&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAho-EgoyMDI3LTAxLTMwIh4KA0xIUhIKMjAyNy0wMS0zMBoDRFhCKgJFSzICMzBqBwgBEgNMSFJyBwgBEgNEWEJAAUgDcAGCAQsI____________AZgBAg",
+      "departure_token": null,
+      "carbon_emissions_grams": 1533000,
+      "carbon_emissions_diff_typical": -63000,
+      "airline_logo": null,
+      "extensions": []
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T19:00",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-31T05:55",
+          "duration_minutes": 415,
+          "airline": "Emirates",
+          "airline_logo": null,
+          "flight_number": "EK 32",
+          "aircraft": "Airbus A380",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [],
+      "total_duration_minutes": 415,
+      "price": 3142.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgRFSzMyGgsIo5YTEAIaA0dCUDgdcNj6GA==",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTAxLTMwIh4KA0xIUhIKMjAyNy0wMS0zMBoDRFhCKgJFSzICMzJqBwgBEgNMSFJyBwgBEgNEWEJAAUgDcAGCAQsI____________AZgBAg&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAho-EgoyMDI3LTAxLTMwIh4KA0xIUhIKMjAyNy0wMS0zMBoDRFhCKgJFSzICMzJqBwgBEgNMSFJyBwgBEgNEWEJAAUgDcAGCAQsI____________AZgBAg",
+      "departure_token": null,
+      "carbon_emissions_grams": 1533000,
+      "carbon_emissions_diff_typical": -63000,
+      "airline_logo": null,
+      "extensions": []
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T20:20",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-31T07:20",
+          "duration_minutes": 420,
+          "airline": "Emirates",
+          "airline_logo": null,
+          "flight_number": "EK 4",
+          "aircraft": "Airbus A380",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [],
+      "total_duration_minutes": 420,
+      "price": 3142.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgNFSzQaCwijlhMQAhoDR0JQOB1w2PoY",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho9EgoyMDI3LTAxLTMwIh0KA0xIUhIKMjAyNy0wMS0zMBoDRFhCKgJFSzIBNGoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAho9EgoyMDI3LTAxLTMwIh0KA0xIUhIKMjAyNy0wMS0zMBoDRFhCKgJFSzIBNGoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC",
+      "departure_token": null,
+      "carbon_emissions_grams": 1536000,
+      "carbon_emissions_diff_typical": -60000,
+      "airline_logo": null,
+      "extensions": []
+    },
+    {
+      "legs": [
+        {
+          "departure_airport": "LHR",
+          "departure_airport_name": "Heathrow Airport",
+          "departure_time": "2027-01-30T22:00",
+          "arrival_airport": "DXB",
+          "arrival_airport_name": "Dubai International Airport",
+          "arrival_time": "2027-01-31T08:45",
+          "duration_minutes": 405,
+          "airline": "Emirates",
+          "airline_logo": null,
+          "flight_number": "EK 6",
+          "aircraft": "Airbus A380",
+          "travel_class": "business",
+          "legroom": null,
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": false,
+          "plane_and_crew_by": null,
+          "ticket_also_sold_by": []
+        }
+      ],
+      "layovers": [],
+      "total_duration_minutes": 405,
+      "price": 3142.0,
+      "currency": "GBP",
+      "price_type": "total",
+      "booking_token": "CjRISWFubERMbGdSbTBBQWVMUGdCRy0tLS0tLS1jZWh2OC1uMUFBQUFBR3NQTkNVTWk4eTBBEgNFSzYaCwijlhMQAhoDR0JQOB1w2PoY",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho9EgoyMDI3LTAxLTMwIh0KA0xIUhIKMjAyNy0wMS0zMBoDRFhCKgJFSzIBNmoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC&hl=en&gl=gb&curr=GBP",
+      "selection_token": "CBwQAho9EgoyMDI3LTAxLTMwIh0KA0xIUhIKMjAyNy0wMS0zMBoDRFhCKgJFSzIBNmoHCAESA0xIUnIHCAESA0RYQkABSANwAYIBCwj___________8BmAEC",
+      "departure_token": null,
+      "carbon_emissions_grams": 1542000,
+      "carbon_emissions_diff_typical": -54000,
+      "airline_logo": null,
+      "extensions": []
+    }
+  ],
+  "price_insights": {
+    "lowest_price": 1552.0,
+    "price_level": "high",
+    "typical_price_range": null,
+    "price_history": null
+  },
+  "airports": [],
+  "departure_id": "LHR",
+  "arrival_id": "DXB",
+  "outbound_date": "2027-01-30",
+  "return_date": null,
+  "currency": "GBP",
+  "trip_type": "one_way",
+  "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTMwagcIARIDTEhScgcIARIDRFhCQAFIA3ABggELCP___________wGYAQI&hl=en&gl=gb&curr=GBP"
+}

@@ -1,0 +1,230 @@
+{
+  "calendar": [
+    {
+      "outbound_date": "2026-12-21",
+      "return_date": "2026-12-26",
+      "price": 385.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgMzOjgaCwi8rAIQAhoDVVNEOBZwvKwC",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIxagcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjYtMTItMjZqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2026-12-22",
+      "return_date": "2026-12-27",
+      "price": 426.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgM0OjkaCwjozAIQAhoDVVNEOBZw6MwC",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIyagcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjYtMTItMjdqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2026-12-23",
+      "return_date": "2026-12-28",
+      "price": 462.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgQ1OjEwGgsI+OgCEAIaA1VTRDgWcPjoAg==",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIzagcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjYtMTItMjhqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2026-12-24",
+      "return_date": "2026-12-29",
+      "price": 380.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgQ2OjExGgsIrqgCEAIaA1VTRDgWcK6oAg==",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjYtMTItMjlqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2026-12-25",
+      "return_date": "2026-12-30",
+      "price": 418.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgQ3OjEyGgsIhsYCEAIaA1VTRDgWcIbGAg==",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI1agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjYtMTItMzBqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2026-12-26",
+      "return_date": "2026-12-31",
+      "price": 659.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgQ4OjEzGgsI7IIEEAIaA1VTRDgWcOyCBA==",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI2agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjYtMTItMzFqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2026-12-27",
+      "return_date": "2027-01-01",
+      "price": 632.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgQ5OjE0GgsI4O0DEAIaA1VTRDgWcODtAw==",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI3agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMDFqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2026-12-28",
+      "return_date": "2027-01-02",
+      "price": 691.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUxMDoxNRoLCOybBBACGgNVU0Q4FnDsmwQ=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI4agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMDJqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2026-12-29",
+      "return_date": "2027-01-03",
+      "price": 682.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUxMToxNhoLCOiUBBACGgNVU0Q4FnDolAQ=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI5agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMDNqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2026-12-30",
+      "return_date": "2027-01-04",
+      "price": 428.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUxMjoxNxoLCLDOAhACGgNVU0Q4FnCwzgI=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMDRqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2026-12-31",
+      "return_date": "2027-01-05",
+      "price": 368.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUxMzoxOBoLCMCfAhACGgNVU0Q4FnDAnwI=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMDVqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-01",
+      "return_date": "2027-01-06",
+      "price": 331.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUxNDoxORoLCKOCAhACGgNVU0Q4FnCjggI=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMDZqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-02",
+      "return_date": "2027-01-07",
+      "price": 304.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUxNToyMBoLCMDtARACGgNVU0Q4FnDA7QE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMDdqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-03",
+      "return_date": "2027-01-08",
+      "price": 341.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUxNjoyMRoLCLSKAhACGgNVU0Q4FnC0igI=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAzagcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMDhqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-04",
+      "return_date": "2027-01-09",
+      "price": 287.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUxNzoyMhoLCN/fARACGgNVU0Q4FnDf3wE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTA0agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMDlqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-05",
+      "return_date": "2027-01-10",
+      "price": 278.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUxODoyMxoLCNzYARACGgNVU0Q4FnDc2AE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTA1agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMTBqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-06",
+      "return_date": "2027-01-11",
+      "price": 240.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUxOToyNBoLCMC7ARACGgNVU0Q4FnDAuwE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTA2agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMTFqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-07",
+      "return_date": "2027-01-12",
+      "price": 239.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUyMDoyNRoLCLS6ARACGgNVU0Q4FnC0ugE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTA3agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMTJqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-08",
+      "return_date": "2027-01-13",
+      "price": 239.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUyMToyNhoLCLS6ARACGgNVU0Q4FnC0ugE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTA4agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMTNqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-09",
+      "return_date": "2027-01-14",
+      "price": 239.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUyMjoyNxoLCLO6ARACGgNVU0Q4FnCzugE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTA5agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMTRqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-10",
+      "return_date": "2027-01-15",
+      "price": 255.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUyMzoyOBoLCJzHARACGgNVU0Q4FnCcxwE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTEwagcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMTVqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-11",
+      "return_date": "2027-01-16",
+      "price": 188.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUyNDoyORoLCPCSARACGgNVU0Q4FnDwkgE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMTZqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-12",
+      "return_date": "2027-01-17",
+      "price": 260.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUyNTozMBoLCJDLARACGgNVU0Q4FnCQywE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMTdqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-13",
+      "return_date": "2027-01-18",
+      "price": 361.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUyNjozMRoLCPSZAhACGgNVU0Q4FnD0mQI=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTEzagcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMThqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-14",
+      "return_date": "2027-01-19",
+      "price": 256.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUyNzozMhoLCIDIARACGgNVU0Q4FnCAyAE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE0agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMTlqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-15",
+      "return_date": "2027-01-20",
+      "price": 249.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUyODozMxoLCMTCARACGgNVU0Q4FnDEwgE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE1agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMjBqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-16",
+      "return_date": "2027-01-21",
+      "price": 239.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUyOTozNBoLCLO6ARACGgNVU0Q4FnCzugE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE2agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMjFqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-17",
+      "return_date": "2027-01-22",
+      "price": 249.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUzMDozNRoLCLDCARACGgNVU0Q4FnCwwgE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE3agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMjJqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-18",
+      "return_date": "2027-01-23",
+      "price": 229.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUzMTozNhoLCOCyARACGgNVU0Q4FnDgsgE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE4agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMjNqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-19",
+      "return_date": "2027-01-24",
+      "price": 240.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUzMjozNxoLCMC7ARACGgNVU0Q4FnDAuwE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE5agcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMjRqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    },
+    {
+      "outbound_date": "2027-01-20",
+      "return_date": "2027-01-25",
+      "price": 229.0,
+      "booking_token": "CjRIOElpbGZmc19Db01BQmJGVVFCRy0tLS0tLWxybGQxNS1uMkFBQUFBR3NQTkNvRG4weXNBEgUzMzozOBoLCOCyARACGgNVU0Q4FnDgsgE=",
+      "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTIwagcIARIDQk9TcgcIARIDTUlBGh4SCjIwMjctMDEtMjVqBwgBEgNNSUFyBwgBEgNCT1NAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"
+    }
+  ],
+  "lowest_price": 188.0,
+  "cheapest_dates": [
+    "2027-01-11"
+  ],
+  "departure_id": "BOS",
+  "arrival_id": "MIA",
+  "trip_type": "round_trip",
+  "trip_length_days": 5,
+  "currency": "USD"
+}
