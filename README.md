@@ -180,7 +180,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (253 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (302 KB)
 
 ### Search one-way nonstop flights
 
@@ -273,7 +273,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-business.mjs) · [cURL](examples/curl/search-business.sh) · [Output sample](output-samples/search-business.json) (43 KB)
+[Node.js](examples/nodejs/search-business.mjs) · [cURL](examples/curl/search-business.sh) · [Output sample](output-samples/search-business.json) (333 KB)
 
 ### Get the cheapest fare per date
 
@@ -386,10 +386,10 @@ A real response from `GET /v1/google/flights/search`, trimmed to the first items
         {
           "departure_airport": "JFK",
           "departure_airport_name": "John F. Kennedy International Airport",
-          "departure_time": "2027-01-15T18:25",
+          "departure_time": "2027-01-16T18:25",
           "arrival_airport": "LHR",
           "arrival_airport_name": "Heathrow Airport",
-          "arrival_time": "2027-01-16T06:20",
+          "arrival_time": "2027-01-17T06:20",
           "duration_minutes": 415,
           "airline": "American",
           "airline_logo": null,
@@ -413,10 +413,10 @@ A real response from `GET /v1/google/flights/search`, trimmed to the first items
       "price": 622.0,
       "currency": "USD",
       "price_type": "total",
-      "booking_token": "CjRIZlp5ZEZUeHhwN1VBSUJ3dkFCRy0tLS0tLS0tZWZiYm4xM0FBQUFBR3NQTkJvQnl2Z1lBEgVBQTEwMBoLCJ3lAxACGgNVU0Q4HHCd5QM=",
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=CBwQAho_EgoyMDI3LTAxLTE1Ih8KA0pGSxIKMjAyNy0wMS0xNRoDTEhSKgJBQTIDMTAwagcIARIDSkZLcgcIARIDTEhSGh4SCjIwMjctMDEtMjJqBwgBEgNMSFJyBwgBEgNKRktAAUgBcAGCAQsI____________AZgBAQ&hl=e…",
-      "selection_token": "CBwQAho_EgoyMDI3LTAxLTE1Ih8KA0pGSxIKMjAyNy0wMS0xNRoDTEhSKgJBQTIDMTAwagcIARIDSkZLcgcIARIDTEhSGh4SCjIwMjctMDEtMjJqBwgBEgNMSFJyBwgBEgNKRktAAUgBcAGCAQsI____________AZgBAQ",
-      "departure_token": "CBwQAho_EgoyMDI3LTAxLTE1Ih8KA0pGSxIKMjAyNy0wMS0xNRoDTEhSKgJBQTIDMTAwagcIARIDSkZLcgcIARIDTEhSGh4SCjIwMjctMDEtMjJqBwgBEgNMSFJyBwgBEgNKRktAAUgBcAGCAQsI____________AZgBAQ",
+      "booking_token": "CjRIVlpPZ3VkZXNzQklBQVZObWdCRy0tLS0tLS0tbG1iZ2s0MEFBQUFBR3NQWVk0Slc1MVlBEgVBQTEwMBoLCJ3lAxACGgNVU0Q4HHCd5QM=",
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=CBwQAho_EgoyMDI3LTAxLTE2Ih8KA0pGSxIKMjAyNy0wMS0xNhoDTEhSKgJBQTIDMTAwagcIARIDSkZLcgcIARIDTEhSGh4SCjIwMjctMDEtMjNqBwgBEgNMSFJyBwgBEgNKRktAAUgBcAGCAQsI____________AZgBAQ&hl=e…",
+      "selection_token": "CBwQAho_EgoyMDI3LTAxLTE2Ih8KA0pGSxIKMjAyNy0wMS0xNhoDTEhSKgJBQTIDMTAwagcIARIDSkZLcgcIARIDTEhSGh4SCjIwMjctMDEtMjNqBwgBEgNMSFJyBwgBEgNKRktAAUgBcAGCAQsI____________AZgBAQ",
+      "departure_token": "CBwQAho_EgoyMDI3LTAxLTE2Ih8KA0pGSxIKMjAyNy0wMS0xNhoDTEhSKgJBQTIDMTAwagcIARIDSkZLcgcIARIDTEhSGh4SCjIwMjctMDEtMjNqBwgBEgNMSFJyBwgBEgNKRktAAUgBcAGCAQsI____________AZgBAQ",
       "carbon_emissions_grams": 446000,
       "carbon_emissions_diff_typical": 15000,
       "airline_logo": null,
@@ -431,14 +431,14 @@ A real response from `GET /v1/google/flights/search`, trimmed to the first items
         {
           "departure_airport": "JFK",
           "departure_airport_name": "John F. Kennedy International Airport",
-          "departure_time": "2027-01-15T17:00",
-          "arrival_airport": "DUB",
-          "arrival_airport_name": "Dublin Airport",
-          "arrival_time": "2027-01-16T04:30",
-          "duration_minutes": 390,
-          "airline": "Aer Lingus",
+          "departure_time": "2027-01-16T09:33",
+          "arrival_airport": "LHR",
+          "arrival_airport_name": "Heathrow Airport",
+          "arrival_time": "2027-01-16T21:40",
+          "duration_minutes": 427,
+          "airline": "JetBlue",
           "airline_logo": null,
-          "flight_number": "EI 104",
+          "flight_number": "B6 1107",
   …
 ```
 

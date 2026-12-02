@@ -5,11 +5,11 @@
         {
           "departure_airport": "SFO",
           "departure_airport_name": "San Francisco International Airport",
-          "departure_time": "2026-12-31T15:35",
+          "departure_time": "2027-01-01T15:45",
           "arrival_airport": "NRT",
           "arrival_airport_name": "Narita International Airport",
-          "arrival_time": "2027-01-01T19:55",
-          "duration_minutes": 680,
+          "arrival_time": "2027-01-02T19:55",
+          "duration_minutes": 670,
           "airline": "ZIPAIR Tokyo",
           "airline_logo": null,
           "flight_number": "ZG 25",
@@ -28,13 +28,13 @@
         }
       ],
       "layovers": [],
-      "total_duration_minutes": 680,
-      "price": 359.0,
+      "total_duration_minutes": 670,
+      "price": 584.0,
       "currency": "USD",
       "price_type": "total",
-      "booking_token": "CjRIX2JianAtTFRUMHNBSUpGY1FCRy0tLS0tLS0tLWVmeWYyMEFBQUFBR3NQTkJ3SXZaTldBEgRaRzI1GgsIipgCEAIaA1VTRDgccIqYAg==",
-      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI2LTEyLTMxIh4KA1NGTxIKMjAyNi0xMi0zMRoDTlJUKgJaRzICMjVqBwgBEgNTRk9yBwgBEgNOUlRAAUgBcAGCAQsI____________AZgBAg&hl=en&gl=us&curr=USD",
-      "selection_token": "CBwQAho-EgoyMDI2LTEyLTMxIh4KA1NGTxIKMjAyNi0xMi0zMRoDTlJUKgJaRzICMjVqBwgBEgNTRk9yBwgBEgNOUlRAAUgBcAGCAQsI____________AZgBAg",
+      "booking_token": "CjRIRkFSNUd2X3RZSjhBQU5TRUFCRy0tLS0tLS0tLWVmZXExNkFBQUFBR3NQWVk4SzFUZGNBEgRaRzI1GgsI7scDEAIaA1VTRDgccO7HAw==",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTAxLTAxIh4KA1NGTxIKMjAyNy0wMS0wMRoDTlJUKgJaRzICMjVqBwgBEgNTRk9yBwgBEgNOUlRAAUgBcAGCAQsI____________AZgBAg&hl=en&gl=us&curr=USD",
+      "selection_token": "CBwQAho-EgoyMDI3LTAxLTAxIh4KA1NGTxIKMjAyNy0wMS0wMRoDTlJUKgJaRzICMjVqBwgBEgNTRk9yBwgBEgNOUlRAAUgBcAGCAQsI____________AZgBAg",
       "departure_token": null,
       "carbon_emissions_grams": 430000,
       "carbon_emissions_diff_typical": -199000,
@@ -46,10 +46,10 @@
         {
           "departure_airport": "SFO",
           "departure_airport_name": "San Francisco International Airport",
-          "departure_time": "2026-12-31T10:45",
+          "departure_time": "2027-01-01T10:45",
           "arrival_airport": "NRT",
           "arrival_airport_name": "Narita International Airport",
-          "arrival_time": "2027-01-01T15:05",
+          "arrival_time": "2027-01-02T15:05",
           "duration_minutes": 680,
           "airline": "United",
           "airline_logo": null,
@@ -76,12 +76,12 @@
       "price": 878.0,
       "currency": "USD",
       "price_type": "total",
-      "booking_token": "CjRIX2JianAtTFRUMHNBSUpGY1FCRy0tLS0tLS0tLWVmeWYyMEFBQUFBR3NQTkJ3SXZaTldBEgVVQTgzNxoLCMatBRACGgNVU0Q4HHDGrQU=",
-      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI2LTEyLTMxIh8KA1NGTxIKMjAyNi0xMi0zMRoDTlJUKgJVQTIDODM3agcIARIDU0ZPcgcIARIDTlJUQAFIAXABggELCP___________wGYAQI&hl=en&gl=us&curr=USD",
-      "selection_token": "CBwQAho_EgoyMDI2LTEyLTMxIh8KA1NGTxIKMjAyNi0xMi0zMRoDTlJUKgJVQTIDODM3agcIARIDU0ZPcgcIARIDTlJUQAFIAXABggELCP___________wGYAQI",
+      "booking_token": "CjRIRkFSNUd2X3RZSjhBQU5TRUFCRy0tLS0tLS0tLWVmZXExNkFBQUFBR3NQWVk4SzFUZGNBEgVVQTgzNxoLCMatBRACGgNVU0Q4HHDGrQU=",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTAxIh8KA1NGTxIKMjAyNy0wMS0wMRoDTlJUKgJVQTIDODM3agcIARIDU0ZPcgcIARIDTlJUQAFIAXABggELCP___________wGYAQI&hl=en&gl=us&curr=USD",
+      "selection_token": "CBwQAho_EgoyMDI3LTAxLTAxIh8KA1NGTxIKMjAyNy0wMS0wMRoDTlJUKgJVQTIDODM3agcIARIDU0ZPcgcIARIDTlJUQAFIAXABggELCP___________wGYAQI",
       "departure_token": null,
-      "carbon_emissions_grams": 529000,
-      "carbon_emissions_diff_typical": -100000,
+      "carbon_emissions_grams": 560000,
+      "carbon_emissions_diff_typical": -69000,
       "airline_logo": null,
       "extensions": [
         "ANA"
@@ -92,10 +92,10 @@
         {
           "departure_airport": "SFO",
           "departure_airport_name": "San Francisco International Airport",
-          "departure_time": "2026-12-31T11:05",
+          "departure_time": "2027-01-01T11:05",
           "arrival_airport": "NRT",
           "arrival_airport_name": "Narita International Airport",
-          "arrival_time": "2027-01-01T15:25",
+          "arrival_time": "2027-01-02T15:25",
           "duration_minutes": 680,
           "airline": "ANA",
           "airline_logo": null,
@@ -122,12 +122,12 @@
       "price": 878.0,
       "currency": "USD",
       "price_type": "total",
-      "booking_token": "CjRIX2JianAtTFRUMHNBSUpGY1FCRy0tLS0tLS0tLWVmeWYyMEFBQUFBR3NQTkJ3SXZaTldBEgNOSDcaCwjGrQUQAhoDVVNEOBxwxq0F",
-      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho9EgoyMDI2LTEyLTMxIh0KA1NGTxIKMjAyNi0xMi0zMRoDTlJUKgJOSDIBN2oHCAESA1NGT3IHCAESA05SVEABSAFwAYIBCwj___________8BmAEC&hl=en&gl=us&curr=USD",
-      "selection_token": "CBwQAho9EgoyMDI2LTEyLTMxIh0KA1NGTxIKMjAyNi0xMi0zMRoDTlJUKgJOSDIBN2oHCAESA1NGT3IHCAESA05SVEABSAFwAYIBCwj___________8BmAEC",
+      "booking_token": "CjRIRkFSNUd2X3RZSjhBQU5TRUFCRy0tLS0tLS0tLWVmZXExNkFBQUFBR3NQWVk4SzFUZGNBEgNOSDcaCwjGrQUQAhoDVVNEOBxwxq0F",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho9EgoyMDI3LTAxLTAxIh0KA1NGTxIKMjAyNy0wMS0wMRoDTlJUKgJOSDIBN2oHCAESA1NGT3IHCAESA05SVEABSAFwAYIBCwj___________8BmAEC&hl=en&gl=us&curr=USD",
+      "selection_token": "CBwQAho9EgoyMDI3LTAxLTAxIh0KA1NGTxIKMjAyNy0wMS0wMRoDTlJUKgJOSDIBN2oHCAESA1NGT3IHCAESA05SVEABSAFwAYIBCwj___________8BmAEC",
       "departure_token": null,
-      "carbon_emissions_grams": 607000,
-      "carbon_emissions_diff_typical": -22000,
+      "carbon_emissions_grams": 621000,
+      "carbon_emissions_diff_typical": -8000,
       "airline_logo": null,
       "extensions": [
         "United"
@@ -138,11 +138,11 @@
         {
           "departure_airport": "SFO",
           "departure_airport_name": "San Francisco International Airport",
-          "departure_time": "2026-12-31T11:45",
+          "departure_time": "2027-01-01T11:50",
           "arrival_airport": "NRT",
           "arrival_airport_name": "Narita International Airport",
-          "arrival_time": "2027-01-01T16:00",
-          "duration_minutes": 675,
+          "arrival_time": "2027-01-02T16:00",
+          "duration_minutes": 670,
           "airline": "JAL",
           "airline_logo": null,
           "flight_number": "JL 57",
@@ -165,16 +165,16 @@
         }
       ],
       "layovers": [],
-      "total_duration_minutes": 675,
+      "total_duration_minutes": 670,
       "price": 878.0,
       "currency": "USD",
       "price_type": "total",
-      "booking_token": "CjRIX2JianAtTFRUMHNBSUpGY1FCRy0tLS0tLS0tLWVmeWYyMEFBQUFBR3NQTkJ3SXZaTldBEgRKTDU3GgsIxq0FEAIaA1VTRDgccMatBQ==",
-      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI2LTEyLTMxIh4KA1NGTxIKMjAyNi0xMi0zMRoDTlJUKgJKTDICNTdqBwgBEgNTRk9yBwgBEgNOUlRAAUgBcAGCAQsI____________AZgBAg&hl=en&gl=us&curr=USD",
-      "selection_token": "CBwQAho-EgoyMDI2LTEyLTMxIh4KA1NGTxIKMjAyNi0xMi0zMRoDTlJUKgJKTDICNTdqBwgBEgNTRk9yBwgBEgNOUlRAAUgBcAGCAQsI____________AZgBAg",
+      "booking_token": "CjRIRkFSNUd2X3RZSjhBQU5TRUFCRy0tLS0tLS0tLWVmZXExNkFBQUFBR3NQWVk4SzFUZGNBEgRKTDU3GgsIxq0FEAIaA1VTRDgccMatBQ==",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTAxLTAxIh4KA1NGTxIKMjAyNy0wMS0wMRoDTlJUKgJKTDICNTdqBwgBEgNTRk9yBwgBEgNOUlRAAUgBcAGCAQsI____________AZgBAg&hl=en&gl=us&curr=USD",
+      "selection_token": "CBwQAho-EgoyMDI3LTAxLTAxIh4KA1NGTxIKMjAyNy0wMS0wMRoDTlJUKgJKTDICNTdqBwgBEgNTRk9yBwgBEgNOUlRAAUgBcAGCAQsI____________AZgBAg",
       "departure_token": null,
-      "carbon_emissions_grams": 514000,
-      "carbon_emissions_diff_typical": -115000,
+      "carbon_emissions_grams": 532000,
+      "carbon_emissions_diff_typical": -97000,
       "airline_logo": null,
       "extensions": [
         "American",
@@ -184,265 +184,265 @@
   ],
   "other_flights": [],
   "price_insights": {
-    "lowest_price": 359.0,
-    "price_level": "low",
+    "lowest_price": 584.0,
+    "price_level": "high",
     "typical_price_range": [
-      380.0,
-      1400.0
+      280.0,
+      540.0
     ],
     "price_history": [
       [
         1790924400000.0,
-        359.0
+        519.0
       ],
       [
         1791010800000.0,
-        359.0
+        526.0
       ],
       [
         1791097200000.0,
-        359.0
+        526.0
       ],
       [
         1791183600000.0,
-        359.0
+        526.0
       ],
       [
         1791270000000.0,
-        359.0
+        526.0
       ],
       [
         1791356400000.0,
-        359.0
+        526.0
       ],
       [
         1791442800000.0,
-        519.0
+        526.0
       ],
       [
         1791529200000.0,
-        519.0
+        526.0
       ],
       [
         1791615600000.0,
-        515.0
+        526.0
       ],
       [
         1791702000000.0,
-        515.0
+        559.0
       ],
       [
         1791788400000.0,
-        515.0
+        526.0
       ],
       [
         1791874800000.0,
-        515.0
+        526.0
       ],
       [
         1791961200000.0,
-        519.0
+        526.0
       ],
       [
         1792047600000.0,
-        519.0
+        526.0
       ],
       [
         1792134000000.0,
-        519.0
+        526.0
       ],
       [
         1792220400000.0,
-        434.0
+        526.0
       ],
       [
         1792306800000.0,
-        434.0
+        530.0
       ],
       [
         1792393200000.0,
-        534.0
+        559.0
       ],
       [
         1792479600000.0,
-        534.0
+        559.0
       ],
       [
         1792566000000.0,
-        534.0
+        559.0
       ],
       [
         1792652400000.0,
-        534.0
+        559.0
       ],
       [
         1792738800000.0,
-        534.0
+        559.0
       ],
       [
         1792825200000.0,
-        534.0
+        559.0
       ],
       [
         1792911600000.0,
-        534.0
+        559.0
       ],
       [
         1792998000000.0,
-        534.0
+        559.0
       ],
       [
         1793084400000.0,
-        534.0
+        559.0
       ],
       [
         1793170800000.0,
-        534.0
+        559.0
       ],
       [
         1793257200000.0,
-        534.0
+        559.0
       ],
       [
         1793343600000.0,
-        534.0
+        559.0
       ],
       [
         1793430000000.0,
-        534.0
+        559.0
       ],
       [
         1793516400000.0,
-        534.0
+        559.0
       ],
       [
         1793606400000.0,
-        534.0
+        559.0
       ],
       [
         1793692800000.0,
-        534.0
+        559.0
       ],
       [
         1793779200000.0,
-        409.0
+        559.0
       ],
       [
         1793865600000.0,
-        409.0
+        584.0
       ],
       [
         1793952000000.0,
-        409.0
+        584.0
       ],
       [
         1794038400000.0,
-        409.0
+        584.0
       ],
       [
         1794124800000.0,
-        459.0
+        584.0
       ],
       [
         1794211200000.0,
-        459.0
+        634.0
       ],
       [
         1794297600000.0,
-        459.0
+        634.0
       ],
       [
         1794384000000.0,
-        459.0
+        634.0
       ],
       [
         1794470400000.0,
-        459.0
+        634.0
       ],
       [
         1794556800000.0,
-        459.0
+        634.0
       ],
       [
         1794643200000.0,
-        459.0
+        634.0
       ],
       [
         1794729600000.0,
-        459.0
+        634.0
       ],
       [
         1794816000000.0,
-        409.0
+        634.0
       ],
       [
         1794902400000.0,
-        409.0
+        634.0
       ],
       [
         1794988800000.0,
-        409.0
+        634.0
       ],
       [
         1795075200000.0,
-        359.0
+        634.0
       ],
       [
         1795161600000.0,
-        359.0
+        634.0
       ],
       [
         1795248000000.0,
-        359.0
+        634.0
       ],
       [
         1795334400000.0,
-        359.0
+        634.0
       ],
       [
         1795420800000.0,
-        359.0
+        634.0
       ],
       [
         1795507200000.0,
-        359.0
+        634.0
       ],
       [
         1795593600000.0,
-        359.0
+        634.0
       ],
       [
         1795680000000.0,
-        359.0
+        584.0
       ],
       [
         1795766400000.0,
-        359.0
+        584.0
       ],
       [
         1795852800000.0,
-        359.0
+        584.0
       ],
       [
         1795939200000.0,
-        359.0
+        584.0
       ],
       [
         1796025600000.0,
-        359.0
+        584.0
       ],
       [
         1796112000000.0,
-        359.0
+        584.0
       ]
     ]
   },
   "airports": [],
   "departure_id": "SFO",
   "arrival_id": "NRT",
-  "outbound_date": "2026-12-31",
+  "outbound_date": "2027-01-01",
   "return_date": null,
   "currency": "USD",
   "trip_type": "one_way",
-  "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDU0ZPcgcIARIDTlJUQAFIAXABggELCP___________wGYAQI&hl=en&gl=us&curr=USD"
+  "search_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDU0ZPcgcIARIDTlJUQAFIAXABggELCP___________wGYAQI&hl=en&gl=us&curr=USD"
 }
